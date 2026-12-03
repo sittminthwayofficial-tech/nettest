@@ -1,27 +1,27 @@
 {
- "timestamp": "2026-12-02T23:05:31Z",
- "harvested": 30581,
- "unique": 21883,
- "valid": 20769,
- "tcp_ok": 12056,
+ "timestamp": "2026-12-03T02:50:37Z",
+ "harvested": 30553,
+ "unique": 21855,
+ "valid": 20740,
+ "tcp_ok": 12048,
  "core_tested": 800,
- "working": 174,
- "fast_lt100ms": 53,
+ "working": 192,
+ "fast_lt100ms": 58,
  "sources": [
   {
    "prio": 0,
    "name": "peasoft/NoMoreWalls",
    "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
-   "links": 354,
-   "kept_unique": 332,
+   "links": 319,
+   "kept_unique": 304,
    "error": ""
   },
   {
    "prio": 1,
    "name": "nyeinkokoaung404/V2ray-Configs",
    "url": "https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/configs/proxy_configs_tested.txt",
-   "links": 257,
-   "kept_unique": 122,
+   "links": 312,
+   "kept_unique": 110,
    "error": ""
   },
   {
@@ -29,7 +29,7 @@
    "name": "sorenadev-dev/v2rayCollector",
    "url": "https://raw.githubusercontent.com/sorenadev-dev/v2rayCollector/refs/heads/main/sub/tcp-cloudzy.txt",
    "links": 3666,
-   "kept_unique": 3620,
+   "kept_unique": 3637,
    "error": ""
   },
   {
@@ -37,7 +37,7 @@
    "name": "Alirewa/V2ray-Configs",
    "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt",
    "links": 2000,
-   "kept_unique": 1720,
+   "kept_unique": 1715,
    "error": ""
   },
   {
@@ -93,7 +93,7 @@
    "name": "alirezauser67-coder/collector-UI",
    "url": "https://raw.githubusercontent.com/alirezauser67-coder/collector-UI/refs/heads/main/configs.txt",
    "links": 5721,
-   "kept_unique": 4881,
+   "kept_unique": 4880,
    "error": ""
   },
   {
@@ -101,7 +101,7 @@
    "name": "sub.shadowsharing.com",
    "url": "https://sub.shadowsharing.com/static/sub_en",
    "links": 20,
-   "kept_unique": 15,
+   "kept_unique": 16,
    "error": ""
   },
   {
@@ -109,7 +109,7 @@
    "name": "kort0881/vpn-vless-configs-russia",
    "url": "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/output/vless.txt",
    "links": 6688,
-   "kept_unique": 5689,
+   "kept_unique": 5713,
    "error": ""
   },
   {
@@ -117,7 +117,7 @@
    "name": "mahdibland/V2RayAggregator",
    "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt",
    "links": 4382,
-   "kept_unique": 2545,
+   "kept_unique": 2543,
    "error": ""
   },
   {
@@ -125,15 +125,15 @@
    "name": "MatinGhanbari/v2ray-configs",
    "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt",
    "links": 3979,
-   "kept_unique": 1606,
+   "kept_unique": 1607,
    "error": ""
   },
   {
    "prio": 15,
    "name": "Pawdroid/Free-servers",
    "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-   "links": 12,
-   "kept_unique": 1,
+   "links": 13,
+   "kept_unique": 4,
    "error": ""
   },
   {
@@ -148,8 +148,8 @@
    "prio": 17,
    "name": "Au1rxx/free-vpn-subscriptions",
    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt",
-   "links": 1851,
-   "kept_unique": 335,
+   "links": 1801,
+   "kept_unique": 303,
    "error": ""
   },
   {
@@ -157,7 +157,7 @@
    "name": "aqrti201990/free-v2ray-public-list",
    "url": "https://raw.githubusercontent.com/aqrti201990/free-v2ray-public-list/refs/heads/main/mixed-protocol-chunks/EbraSha-Mixed-Config-001.txt",
    "links": 1000,
-   "kept_unique": 744,
+   "kept_unique": 747,
    "error": ""
   },
   {
@@ -165,7 +165,7 @@
    "name": "tg/v2nodes",
    "url": "https://t.me/s/v2nodes",
    "links": 20,
-   "kept_unique": 0,
+   "kept_unique": 1,
    "error": ""
   },
   {
@@ -180,8 +180,8 @@
    "prio": 21,
    "name": "tg/abc_vpn_configs",
    "url": "https://t.me/s/abc_vpn_configs",
-   "links": 18,
-   "kept_unique": 10,
+   "links": 19,
+   "kept_unique": 12,
    "error": ""
   },
   {
@@ -193,123 +193,123 @@
    "error": ""
   }
  ],
- "elapsed_s": 922.5,
- "working_xray": 174,
- "working_app": 174,
+ "elapsed_s": 807.9,
+ "working_xray": 192,
+ "working_app": 192,
  "sea_working": {
-  "total": 16,
+  "total": 26,
   "by_country": {
-   "NL": 40,
-   "US": 35,
-   "GB": 9,
-   "IT": 9,
-   "CA": 8,
-   "JP": 7,
-   "DE": 7,
-   "SG": 7,
-   "FR": 5,
-   "SE": 5,
-   "RU": 3,
-   "KR": 2,
-   "CH": 2,
+   "US": 36,
+   "NL": 34,
+   "SG": 13,
+   "IT": 11,
+   "CA": 10,
+   "DE": 8,
+   "JP": 8,
+   "GB": 7,
+   "FR": 7,
+   "SE": 6,
+   "CH": 5,
+   "HK": 3,
    "TR": 2,
    "BR": 2,
-   "MY": 1,
-   "IN": 1,
+   "ES": 1,
+   "RU": 1,
    "AE": 1,
-   "HK": 1
+   "VN": 1,
+   "MY": 1
   }
  },
- "median_proxy_ms": 660.0,
+ "median_proxy_ms": 545.5,
  "top10": [
   {
-   "protocol": "vmess",
-   "name": "001 · 🇺🇸 United States · VMESS",
+   "protocol": "ss",
+   "name": "001 · 🇺🇸 United States · SS",
    "country": "US",
-   "proxy_ms": 89.6,
-   "mbps": 114.94,
-   "score": 92.8,
-   "source": "nyeinkokoaung404/V2ray-Configs"
+   "proxy_ms": 149.3,
+   "mbps": 36.23,
+   "score": 91.3,
+   "source": "peasoft/NoMoreWalls"
   },
   {
-   "protocol": "vless",
-   "name": "002 · 🇺🇸 United States · VLESS",
-   "country": "US",
-   "proxy_ms": 135.7,
-   "mbps": 86.47,
-   "score": 91.6,
+   "protocol": "ss",
+   "name": "002 · 🇨🇦 Canada · SS",
+   "country": "CA",
+   "proxy_ms": 175.3,
+   "mbps": 36.86,
+   "score": 90.6,
    "source": "nyeinkokoaung404/V2ray-Configs"
   },
   {
    "protocol": "ss",
    "name": "003 · 🇺🇸 United States · SS",
    "country": "US",
-   "proxy_ms": 203.5,
-   "mbps": 38.76,
-   "score": 89.9,
+   "proxy_ms": 190.5,
+   "mbps": 34.3,
+   "score": 90.2,
+   "source": "nyeinkokoaung404/V2ray-Configs"
+  },
+  {
+   "protocol": "ss",
+   "name": "004 · 🇺🇸 United States · SS",
+   "country": "US",
+   "proxy_ms": 199.3,
+   "mbps": 31.24,
+   "score": 90.0,
+   "source": "nyeinkokoaung404/V2ray-Configs"
+  },
+  {
+   "protocol": "vmess",
+   "name": "005 · 🇺🇸 United States · VMESS",
+   "country": "US",
+   "proxy_ms": 219.8,
+   "mbps": 14.84,
+   "score": 89.5,
+   "source": "nyeinkokoaung404/V2ray-Configs"
+  },
+  {
+   "protocol": "ss",
+   "name": "006 · 🇭🇰 Hong Kong · SS",
+   "country": "HK",
+   "proxy_ms": 223.3,
+   "mbps": 14.41,
+   "score": 89.4,
+   "source": "nyeinkokoaung404/V2ray-Configs"
+  },
+  {
+   "protocol": "ss",
+   "name": "007 · 🇺🇸 United States · SS",
+   "country": "US",
+   "proxy_ms": 230.4,
+   "mbps": 29.39,
+   "score": 89.2,
    "source": "peasoft/NoMoreWalls"
   },
   {
    "protocol": "vmess",
-   "name": "004 · 🇺🇸 United States · VMESS",
+   "name": "008 · 🇺🇸 United States · VMESS",
    "country": "US",
-   "proxy_ms": 206.5,
-   "mbps": 4.63,
-   "score": 89.8,
-   "source": "nyeinkokoaung404/V2ray-Configs"
-  },
-  {
-   "protocol": "vless",
-   "name": "005 · 🇺🇸 United States · VLESS",
-   "country": "US",
-   "proxy_ms": 209.9,
-   "mbps": 36.62,
-   "score": 89.8,
-   "source": "nyeinkokoaung404/V2ray-Configs"
-  },
-  {
-   "protocol": "vmess",
-   "name": "006 · 🇺🇸 United States · VMESS",
-   "country": "US",
-   "proxy_ms": 214.7,
-   "mbps": 0,
-   "score": 89.6,
-   "source": "nyeinkokoaung404/V2ray-Configs"
-  },
-  {
-   "protocol": "vmess",
-   "name": "007 · 🇺🇸 United States · VMESS",
-   "country": "US",
-   "proxy_ms": 254.5,
-   "mbps": 2.04,
-   "score": 88.6,
+   "proxy_ms": 233.2,
+   "mbps": 40.92,
+   "score": 89.2,
    "source": "nyeinkokoaung404/V2ray-Configs"
   },
   {
    "protocol": "ss",
-   "name": "008 · 🇺🇸 United States · SS",
+   "name": "009 · 🇺🇸 United States · SS",
    "country": "US",
-   "proxy_ms": 258.6,
-   "mbps": 5.11,
-   "score": 88.5,
+   "proxy_ms": 237.1,
+   "mbps": 32.42,
+   "score": 89.1,
    "source": "nyeinkokoaung404/V2ray-Configs"
   },
   {
    "protocol": "vmess",
-   "name": "009 · 🇺🇸 United States · VMESS",
+   "name": "010 · 🇺🇸 United States · VMESS",
    "country": "US",
-   "proxy_ms": 268.2,
-   "mbps": 7.07,
-   "score": 88.3,
-   "source": "nyeinkokoaung404/V2ray-Configs"
-  },
-  {
-   "protocol": "ss",
-   "name": "010 · 🇺🇸 United States · SS",
-   "country": "US",
-   "proxy_ms": 268.2,
-   "mbps": 7.86,
-   "score": 88.3,
+   "proxy_ms": 237.6,
+   "mbps": 33.21,
+   "score": 89.1,
    "source": "nyeinkokoaung404/V2ray-Configs"
   }
  ]
